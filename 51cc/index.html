@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51cc免费版_轻量级协作云办公_在线文档与项目管理</title>
+<meta name="description" content="51cc免费版是面向中小团队的轻量级协作云办公平台，提供免费在线文档、表格、项目看板与任务协同，开箱即用，数据云端同步，助力团队高效协作。">
+<meta name="keywords" content="51cc免费版,在线协作,免费云办公,项目管理工具,团队协作平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51cc免费版_轻量级协作云办公_在线文档与项目管理">
+<meta property="og:description" content="51cc免费版提供免费在线文档、表格与项目看板，轻量级协作云办公，助力团队高效协同。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f66f5;
+  --brand-dark:#1f47b8;
+  --brand-soft:#e8efff;
+  --accent:#12b5a5;
+  --ink:#1b2233;
+  --ink-2:#48526b;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,71,184,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.2em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:999}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);transition:.2s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .25rem .25rem .8rem}
+.search-box input{border:0;outline:0;font-size:.9rem;width:8.5rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-dark)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;background:var(--brand);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.92rem;font-weight:600;transition:.2s}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.btn.small{padding:.35rem .9rem;font-size:.85rem}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--brand-dark)}
+/* hero */
+.hero{background:linear-gradient(160deg,#eef3ff 0%,#f6f8fd 55%,#effaf8 100%);padding:3.6rem 0 3rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 .9rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:34rem}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;font-size:.9rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover}
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{text-align:center;max-width:46rem;margin:0 auto 2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{display:inline-block;color:var(--brand-dark);background:var(--brand-soft);font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem}
+/* feature filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;box-shadow:0 2px 10px rgba(31,71,184,.04)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8ff}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .tag{display:inline-block;font-size:.75rem;color:var(--accent);background:#e6faf7;border-radius:999px;padding:.12rem .6rem;margin-bottom:.5rem;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* showcase */
+.showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.show-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,71,184,.04);transition:.25s;display:flex;flex-direction:column}
+.show-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.show-card img{aspect-ratio:16/10;object-fit:cover}
+.show-body{padding:1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show-body h3{margin:0;font-size:1.02rem}
+.show-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.acts{display:flex;gap:.4rem;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-soft);border-color:#b9cbff;color:var(--brand-dark);font-weight:700}
+.act.fav.on{background:#fff1e6;border-color:#ffcda3;color:#c9611a}
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-size:.88rem}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f9fbff}
+.ok{color:#12996f;font-weight:700}
+.no{color:#8b93a7}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.step h3{margin:.7rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+/* news */
+.news{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;transition:.2s}
+.news-item:hover{border-color:#c9d8ff;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--brand-dark);font-weight:700}
+.news-item h3{margin:.35rem 0 .4rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+.aside-card{background:linear-gradient(160deg,#1f2a49,#243a72);color:#eaf0ff;border-radius:var(--radius);padding:1.5rem}
+.aside-card h3{margin:0 0 .8rem;font-size:1.1rem;color:#fff}
+.aside-card p{font-size:.92rem;color:#c7d4f5;margin:0 0 1rem}
+.aside-card .btn{background:#fff;color:var(--brand-dark)}
+.aside-card .btn:hover{background:#e6eeff}
+.aside-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.aside-tags span{background:rgba(255,255,255,.12);padding:.25rem .7rem;border-radius:999px;font-size:.8rem;color:#dbe6ff}
+/* faq */
+.faq-list{max-width:56rem;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:.2s}
+.faq.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.93rem}
+.faq.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+/* cta band */
+.cta-band{background:linear-gradient(120deg,var(--brand) 0%,#3a7bff 60%,var(--accent) 100%);color:#fff;border-radius:24px;padding:2.4rem 1.6rem;text-align:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.3vw,1.85rem)}
+.cta-band p{margin:0 auto 1.3rem;max-width:38rem;color:#e9f0ff;font-size:.96rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#e8efff}
+/* footer */
+footer.site{background:#161d2f;color:#a8b3cc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1b2233;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(16,22,38,.55);display:none;place-items:center;z-index:150;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal .modal-acts{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .news{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 1.2rem}
+  nav.main a{display:block;padding:.7rem .4rem;border-radius:8px}
+  .search-box input{width:6.4rem}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51cc免费版",
+  "url":"https://www.example.com/",
+  "description":"51cc免费版是面向中小团队的轻量级协作云办公平台，提供免费在线文档、表格、项目看板与任务协同。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51cc免费版首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51cc免费版</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#showcase">场景案例</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#guide">上手步骤</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search">
+        <label for="siteSearch" class="skip">搜索站内内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索功能或场景">
+        <button type="submit">搜索</button>
+      </form>
+      <a class="btn small" href="#cta">免费体验</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量级协作云办公</span>
+        <h1>51cc免费版<span>让团队协作开箱即用</span></h1>
+        <p class="lead">51cc免费版面向中小团队与远程协作场景，把在线文档、表格、项目看板和任务提醒放进同一个工作空间。无需部署服务器，注册即可使用，文档实时同步，让每一次讨论都落在同一份资料上。</p>
+        <div class="cta-row">
+          <a class="btn" href="#guide">查看上手步骤</a>
+          <a class="btn ghost" href="#compare">免费与进阶版对比</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10人</strong>免费协作成员上限</div>
+          <div><strong>5GB</strong>赠送云端存储空间</div>
+          <div><strong>0元</strong>永久免费基础版</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="团队成员在办公桌前使用51cc免费版在线文档进行实时协作讨论" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">核心功能</span>
+        <h2>51cc免费版提供哪些实用能力</h2>
+        <p>从日常文档写作到跨部门项目推进，免费版已经覆盖团队协作最常用的六个模块，点击分类标签可快速筛选。</p>
+      </div>
+      <div class="filters" id="filterRow" role="tablist" aria-label="功能分类筛选">
+        <button class="chip active" data-filter="all">全部功能</button>
+        <button class="chip" data-filter="doc">文档编辑</button>
+        <button class="chip" data-filter="project">项目协同</button>
+        <button class="chip" data-filter="cloud">云端管理</button>
+      </div>
+      <div class="cards" id="featureCards">
+        <article class="card" data-cat="doc">
+          <span class="tag">文档编辑</span>
+          <h3>多人实时在线文档</h3>
+          <p>支持标题分层、待办清单与评论批注，多人光标同时可见。51cc免费版的版本历史保留最近三十天记录，误删内容可一键恢复。</p>
+        </article>
+        <article class="card" data-cat="doc">
+          <span class="tag">文档编辑</span>
+          <h3>轻量表格与统计</h3>
+          <p>内置常用函数与条件格式，适合排班表、报价单、内容排期表。免费版与在线文档共享同一份权限体系，避免重复导表。</p>
+        </article>
+        <article class="card" data-cat="project">
+          <span class="tag">项目协同</span>
+          <h3>看板式任务流转</h3>
+          <p>待处理、进行中、已完成三列自由增删，任务可指派成员、设置截止日期与优先级，拖拽即可改变状态，进度实时同步。</p>
+        </article>
+        <article class="card" data-cat="project">
+          <span class="tag">项目协同</span>
+          <h3>评论与@提醒</h3>
+          <p>在文档段落或任务卡片下直接评论，使用@提醒具体同事，消息汇总到待办中心，减少群聊刷屏带来的信息遗漏。</p>
+        </article>
+        <article class="card" data-cat="cloud">
+          <span class="tag">云端管理</span>
+          <h3>云端自动同步</h3>
+          <p>内容保存即上传云端，网页端与移动浏览器访问一致。断网时本地暂存编辑，网络恢复后自动合并，避免重复上传。</p>
+        </article>
+        <article class="card" data-cat="cloud">
+          <span class="tag">云端管理</span>
+          <h3>权限分级共享</h3>
+          <p>链接可设置为仅查看、可评论、可编辑三档权限，可附加访问密码与有效期。51cc免费版外部协作同样受这组规则保护。</p>
+        </article>
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的功能，请尝试其他关键词或切换分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase" style="background:#eef3ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">场景案例</span>
+        <h2>51cc免费版在不同团队中的真实用法</h2>
+        <p>以下场景来自公开的使用反馈整理，均为免费版可实现的日常协作方式，点击卡片上的按钮可点赞或收藏，方便稍后回顾。</p>
+      </div>
+      <div class="showcase" id="showcaseGrid">
+        <article class="show-card" data-cat="project">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="创业团队白板前讨论51cc免费版项目看板的分工安排" width="800" height="500">
+          <div class="show-body">
+            <h3>十人创业团队的周会取代计划</h3>
+            <p>把周会议题写进51cc免费版在线文档，会前各自补充进展，会上只看冲突项。会后文档直接转成任务看板，责任人和截止时间一一对应。</p>
+            <div class="meta-row">
+              <span>创业团队 · 周会管理</span>
+              <span class="acts">
+                <button class="act like" data-count="86">👍 86</button>
+                <button class="act fav">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="编辑在笔记本上审校51cc免费版在线文档的稿件内容" width="800" height="500">
+          <div class="show-body">
+            <h3>内容团队的选题排期与审校</h3>
+            <p>选题池用表格记录，稿件在文档里完成三轮批注。51cc免费版的评论串保留审校意见记录，主编只需关注未解决的批注数量。</p>
+            <div class="meta-row">
+              <span>内容团队 · 稿件流程</span>
+              <span class="acts">
+                <button class="act like" data-count="134">👍 134</button>
+                <button class="act fav">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-cat="cloud">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="远程办公成员通过51cc免费版在浏览器中查看共享资料" width="800" height="500">
+          <div class="show-body">
+            <h3>远程小组的共享资料库</h3>
+            <p>产品手册、客户答疑模板集中在同一空间，按权限开放给外部顾问。临时新增成员只需发送链接，无需再逐个转发附件版本。</p>
+            <div class="meta-row">
+              <span>远程团队 · 资料共享</span>
+              <span class="acts">
+                <button class="act like" data-count="59">👍 59</button>
+                <button class="act fav">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-cat="project">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="设计部门在会议室核对51cc免费版看板中的交付节点" width="800" height="500">
+          <div class="show-body">
+            <h3>设计交付的节点追踪</h3>
+            <p>以项目为单位建立看板，需求、交付、反馈三阶段清晰可见。51cc免费版的截止提醒在到期前一天推送，减少临时催稿的情况。</p>
+            <div class="meta-row">
+              <span>设计团队 · 节点追踪</span>
+              <span class="acts">
+                <button class="act like" data-count="97">👍 97</button>
+                <button class="act fav">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">版本对比</span>
+        <h2>51cc免费版能做到什么程度</h2>
+        <p>把免费版与进阶版的边界说清楚，团队可根据规模与合规需求自行判断。以下为当前公开的能力说明。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">51cc免费版与进阶版能力对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">能力项</th>
+              <th scope="col">51cc免费版</th>
+              <th scope="col">进阶版</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>协作成员上限</td>
+              <td>10 人</td>
+              <td>不限成员</td>
+            </tr>
+            <tr>
+              <td>云端存储空间</td>
+              <td>5GB</td>
+              <td>100GB 起</td>
+            </tr>
+            <tr>
+              <td>在线文档与表格</td>
+              <td class="ok">全部开放</td>
+              <td class="ok">全部开放</td>
+            </tr>
+            <tr>
+              <td>任务看板</td>
+              <td class="ok">支持 5 个项目</td>
+              <td class="ok">不限项目数</td>
+            </tr>
+            <tr>
+              <td>版本历史</td>
+              <td>30 天</td>
+              <td>365 天</td>
+            </tr>
+            <tr>
+              <td>操作审计日志</td>
+              <td class="no">不支持</td>
+              <td class="ok">支持导出</td>
+            </tr>
+            <tr>
+              <td>外部协作链接</td>
+              <td class="ok">支持权限设置</td>
+              <td class="ok">支持细化到字段</td>
+            </tr>
+            <tr>
+              <td>服务响应</td>
+              <td>社区答疑</td>
+              <td>工作日专线支持</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eef3ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">上手步骤</span>
+        <h2>四步完成团队工作空间搭建</h2>
+        <p>新团队从注册到完成第一个协作项目，通常不超过二十分钟。以下是经过验证的推荐顺序。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创建团队空间</h3>
+          <p>注册后填写团队名称与成员邮箱，系统自动生成默认空间。51cc免费版会同步创建示例文档，方便快速理解结构。</p>
+        </div>
+        <div class="step">
+          <h3>邀请成员并设权限</h3>
+          <p>按角色分配管理员、编辑与访客三类权限。访客仅能查看指定链接内容，适合外部顾问与短期协作人员。</p>
+        </div>
+        <div class="step">
+          <h3>建立常用模板</h3>
+          <p>把周报、会议纪要、需求说明保存为模板，团队成员基于同一格式填写，后续检索与汇总会轻松许多。</p>
+        </div>
+        <div class="step">
+          <h3>导入现有资料</h3>
+          <p>支持批量上传常见文档格式并在云端转换。导入完成后统一设置目录层级，避免历史文件继续堆积在个人电脑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>51cc免费版近期动态与使用观察</h2>
+        <p>整理与产品更新、使用技巧相关的公开信息，帮助团队判断是否需要调整现有协作方式。</p>
+      </div>
+      <div class="news">
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-24">2026年11月24日</time>
+            <h3>任务看板的截止提醒重新排序</h3>
+            <p>51cc免费版的提醒通知改为按截止时间分组展示，同一项目内的临近任务集中呈现，成员可在待办中心一次处理多项提醒，减少切换页面的次数。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-12">2026年11月12日</time>
+            <h3>在线表格支持更多条件格式规则</h3>
+            <p>新增文本包含、重复值标记等规则组合，排期表与报价单的可视化标注更灵活。免费版用户无需额外设置即可在新建表格中直接使用。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-30">2026年10月30日</time>
+            <h3>外部协作链接增加访问记录概览</h3>
+            <p>开启外部协作的链接可在设置页查看访问次数与最近访问时间，团队据此判断链接是否需要及时回收或重新设置有效期。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-16">2026年10月16日</time>
+            <h3>移动浏览器端编辑体验优化</h3>
+            <p>针对手机端浏览器的输入与滚动表现做了调整，在弱网环境下优先保留本地输入内容，网络恢复后再与云端合并，避免编辑过程中的内容丢失。</p>
+          </article>
+        </div>
+        <aside class="aside-card" aria-label="使用建议">
+          <h3>团队选型小建议</h3>
+          <p>如果团队规模在十人以内、以文档与任务协同为主，51cc免费版已经能满足日常工作。当出现跨部门权限细分、长期审计等需求时，再考虑升级方案更为划算。</p>
+          <p class="aside-tags">
+            <span>文档协作</span>
+            <span>任务看板</span>
+            <span>权限管理</span>
+            <span>云端同步</span>
+          </p>
+          <a class="btn" href="#faq">查看常见问题</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef3ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于51cc免费版的高频疑问</h2>
+        <p>点击问题查看答案，以下内容依据产品说明与用户反馈整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">51cc免费版是永久免费吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>免费版为长期开放的基础方案，不设到期时间。它包含在线文档、表格、任务看板与基础权限管理，不限制使用时长，仅对成员数量、存储空间与部分高级能力做了上限设置。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">免费版的数据安全性如何保障？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>传输过程统一加密，云端存储采用多副本机制。免费版同样支持访问链接的密码与有效期设置，团队管理员可以为不同成员分配查看、评论或编辑权限。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">成员超过十人怎么办？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>免费版协作成员上限为十人，可以通过外部协作链接邀请短期参与者。当常用成员持续增加时，建议对比进阶版的成员与存储额度，按实际需求选择。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">可以导入已有的本地文档吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持批量上传常见文档格式并在云端转换。导入后建议统一整理目录层级与命名规则，便于后续通过站内搜索快速定位内容。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">移动端使用是否方便？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通过手机浏览器即可访问空间，界面按屏幕宽度自适应。查看文档、处理待办与回复评论均已适配小屏，网络较差时会先保留本地编辑内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>现在就用51cc免费版开启团队协作</h2>
+        <p>注册团队空间，邀请成员，建立第一个文档与看板。免费版足以支撑十人以内团队的日常协作与项目推进。</p>
+        <a class="btn" href="#top">返回顶部了解功能</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>51cc免费版</h4>
+        <p style="font-size:.9rem;margin:0">轻量级协作云办公平台，提供免费在线文档、表格与任务看板，帮助中小团队把沟通与资料放进同一个空间，减少信息分散带来的反复确认。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#guide">上手步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#showcase">场景案例</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>社区答疑：community@example.com</li>
+          <li>商务合作：biz@example.com</li>
+          <li>服务时间：工作日 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51cc免费版 · 保留所有权利</span>
+      <span>关键词：51cc免费版 · 免费云办公 · 团队协作平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-acts">
+      <button class="btn ghost" id="modalCancel" type="button">关闭</button>
+      <button class="btn" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+    menuToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  // 功能分类筛选
+  var chips = document.querySelectorAll('.chip');
+  var featureCards = document.querySelectorAll('#featureCards .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      featureCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.hidden = visible !== 0;
+    });
+  });
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  function applySearch(q){
+    q = (q || '').trim().toLowerCase();
+    if(!q){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      var all = document.querySelector('.chip[data-filter="all"]');
+      if(all) all.classList.add('active');
+      featureCards.forEach(function(card){ card.style.display = ''; });
+      emptyTip.hidden = true;
+      return;
+    }
+    var found = 0;
+    featureCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    emptyTip.hidden = found !== 0;
+    if(found === 0){
+      showToast('未找到相关功能，已提示无结果');
+    }else{
+      showToast('已筛选出 ' + found + ' 个相关功能');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applySearch(searchInput.value);
+    document.getElementById('features').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applySearch('');
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('on')){
+        n--;
+        btn.classList.remove('on');
+        btn.textContent = '👍 ' + n;
+        showToast('已取消点赞');
+      }else{
+        n++;
+        btn.classList.add('on');
+        btn.textContent = '👍 ' + n;
+        showToast('感谢点赞，已记录');
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，稍后可回顾');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      // 关闭其它
+      document.querySelectorAll('.faq').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 模态框
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 页脚关键词点击反馈：复制链接
+  var copyTriggers = document.querySelectorAll('.foot-bottom span:last-child');
+  copyTriggers.forEach(function(el){
+    el.style.cursor = 'pointer';
+    el.title = '点击复制当前页面链接';
+    el.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // 资讯卡片：作者信息弹窗
+  document.querySelectorAll('.news-item').forEach(function(item){
+    item.style.cursor = 'pointer';
+    item.addEventListener('click', function(){
+      var t = item.querySelector('h3') ? item.querySelector('h3').textContent : '资讯';
+      openModal('内容说明', '该条目为「' + t + '」相关的公开信息整理，如需进一步核对，请以团队实际使用情况为准。');
+    });
+  });
+
+  // 场景卡片的作者信息弹窗入口（长按/双击备用）
+  document.querySelectorAll('.show-card .show-body h3').forEach(function(h){
+    h.addEventListener('dblclick', function(){
+      openModal('场景说明', '「' + h.textContent + '」为基于公开反馈整理的典型使用场景，可在51cc免费版中通过文档与看板组合实现。');
+    });
+  });
+})();
+</script>
+</body>
+</html>
