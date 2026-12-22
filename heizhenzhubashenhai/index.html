@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑真珠_黑真珠饰品工艺_天然黑真珠鉴别保养</title>
+<meta name="description" content="黑真珠品牌官网：专注天然黑真珠饰品的设计与工艺，提供黑真珠鉴别知识、等级标准、日常保养指南与定制服务，精选南洋黑珍珠耳饰、项链与吊坠。">
+<meta name="keywords" content="黑真珠,黑真珠饰品,黑真珠鉴别,黑珍珠保养,南洋黑真珠">
+<meta name="theme-color" content="#0f1b2d">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黑真珠",
+  "url": "https://www.heizhenzhu.example",
+  "logo": "https://www.heizhenzhu.example/logo.svg",
+  "description": "黑真珠品牌官方网站，专注天然黑真珠饰品设计与珍珠分级工艺。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "深圳",
+    "streetAddress": "南山区海岸城东区珠宝街"
+  },
+  "sameAs": [
+    "https://www.heizhenzhu.example/weibo",
+    "https://www.heizhenzhu.example/xiaohongshu"
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#0f1b2d;
+  --ink-soft:#1c2b42;
+  --teal:#1f6f78;
+  --teal-light:#2f8f97;
+  --gold:#c9a227;
+  --mist:#eef2f6;
+  --paper:#ffffff;
+  --muted:#5c6b80;
+  --line:#dbe3ec;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,27,45,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f7f9fc 0%,#edf2f7 100%);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--ink);
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#7fd0d8,#1f6f78 55%,#0f1b2d);
+  box-shadow:0 3px 10px rgba(31,111,120,.45);
+  flex:0 0 auto;
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--mist);color:var(--teal);outline:none}
+.nav a.active{background:rgba(31,111,120,.12);color:var(--teal);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--mist);border-radius:999px;padding:.35rem .7rem;
+  border:1px solid transparent;transition:border .25s;
+}
+.search-box:focus-within{border-color:var(--teal-light);background:#fff}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-box input::placeholder{color:#8c9aab}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.2rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s,background .25s,color .25s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--teal),var(--ink));color:#fff;box-shadow:0 6px 18px rgba(31,111,120,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,111,120,.42)}
+.btn-ghost{background:#fff;color:var(--teal);border-color:var(--teal)}
+.btn-ghost:hover{background:var(--teal);color:#fff}
+.btn:focus-visible{outline:3px solid rgba(31,111,120,.45);outline-offset:2px}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:transform .25s;
+}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 82% 8%,rgba(47,143,151,.28),transparent 60%),
+             linear-gradient(145deg,#0f1b2d 0%,#16324a 55%,#1f6f78 120%);
+  color:#eef4f8;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 20% 30%,rgba(255,255,255,.07) 0 2px,transparent 3px),
+                   radial-gradient(circle at 70% 70%,rgba(201,162,39,.10) 0 2px,transparent 3px);
+  background-size:120px 120px,180px 180px;
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  color:#9fdbe0;border:1px solid rgba(159,219,224,.4);border-radius:999px;padding:.3rem .9rem;margin-bottom:1.2rem;
+}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.25;font-weight:800;letter-spacing:.02em;margin-bottom:1rem}
+h1 em{font-style:normal;color:#f0cf6a}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#c8d8e4;max-width:36rem;margin-bottom:1.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:30rem}
+.hero-stats div{border-left:2px solid rgba(240,207,106,.6);padding-left:.8rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.3}
+.hero-stats span{font-size:.8rem;color:#a9bece}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 30px 60px rgba(5,12,22,.5);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;right:14px;
+  background:rgba(10,20,34,.72);backdrop-filter:blur(6px);
+  border-radius:12px;padding:.7rem .9rem;font-size:.82rem;color:#d7e5ef;
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+}
+.hero-badge b{color:#f0cf6a}
+
+/* section base */
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:.2em;color:var(--teal);font-weight:700;text-transform:uppercase;
+  display:inline-block;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.35;font-weight:800;margin-bottom:.6rem}
+h3{font-size:1.15rem;font-weight:700;margin-bottom:.5rem}
+.section-head p{color:var(--muted);font-size:1rem}
+.card{
+  background:var(--paper);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,27,45,.14);border-color:rgba(31,111,120,.35)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.about-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.pill-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.pill-tags button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .22s;
+}
+.pill-tags button:hover{border-color:var(--teal);color:var(--teal)}
+.pill-tags button[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+/* standards */
+.std-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.std-card{position:relative;overflow:hidden}
+.std-card .num{
+  font-size:2.4rem;font-weight:800;color:rgba(31,111,120,.14);line-height:1;margin-bottom:.3rem;
+}
+.std-card p{color:var(--muted);font-size:.94rem}
+.std-card .bar{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--gold));margin-top:1rem}
+
+/* products / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  cursor:pointer;font-size:.88rem;color:var(--ink-soft);font-family:inherit;transition:all .22s;
+}
+.filter-bar .chip:hover{border-color:var(--teal);color:var(--teal)}
+.filter-bar .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter-count{font-size:.85rem;color:var(--muted);margin-left:auto}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.4rem}
+.product-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.product-card .thumb{position:relative;overflow:hidden}
+.product-card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.product-card:hover .thumb img{transform:scale(1.06)}
+.product-card .badge{
+  position:absolute;top:12px;left:12px;background:rgba(15,27,45,.82);color:#f0cf6a;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.product-body h3{margin:0;font-size:1.05rem}
+.product-body p{font-size:.9rem;color:var(--muted);flex:1}
+.product-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.2rem}
+.price{color:var(--teal);font-weight:800;font-size:.98rem}
+.product-actions{display:flex;gap:.45rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--muted);cursor:pointer;
+  font-family:inherit;transition:all .22s;
+}
+.icon-btn:hover{border-color:var(--teal);color:var(--teal)}
+.icon-btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.icon-btn.liked{background:#fdecec;border-color:#e38b8b;color:#c64141}
+.icon-btn.saved{background:#e9f5f6;border-color:var(--teal-light);color:var(--teal)}
+.empty-state{display:none;text-align:center;padding:2.5rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-state.show{display:block}
+
+/* knowledge accordion */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item.open{border-color:rgba(31,111,120,.45);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--teal)}
+.faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);position:relative;transition:all .25s}
+.faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--teal);top:50%;left:50%;transform:translate(-50%,-50%)}
+.faq-q .plus::before{width:10px;height:2px}
+.faq-q .plus::after{width:2px;height:10px;transition:transform .25s}
+.faq-item.open .plus{background:var(--teal);border-color:var(--teal)}
+.faq-item.open .plus::before,.faq-item.open .plus::after{background:#fff}
+.faq-item.open .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.94rem}
+
+/* news / journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem}
+.journal-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.journal-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.journal-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.journal-body .date{font-size:.78rem;color:var(--teal);letter-spacing:.06em}
+.journal-body h3{font-size:1.05rem;margin:0}
+.journal-body p{font-size:.9rem;color:var(--muted);flex:1}
+.read-link{font-size:.85rem;color:var(--teal);font-weight:600;display:inline-flex;align-items:center;gap:.3rem}
+.read-link:hover{text-decoration:underline}
+
+/* service / CTA */
+.cta-band{
+  background:linear-gradient(130deg,var(--ink),#16324a 60%,var(--teal));
+  color:#eef4f8;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 50px rgba(15,27,45,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c2d4e1;margin-bottom:1.3rem}
+.cta-form{display:grid;gap:.7rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:#a9c0d1}
+.cta-form input:focus{border-color:#f0cf6a;background:rgba(255,255,255,.16)}
+.cta-form .btn-primary{background:linear-gradient(135deg,#f0cf6a,#c9a227);color:#1b1a10;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+.form-note{font-size:.8rem;color:#9eb6c8;min-height:1.2em}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b8c8d8;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#b8c8d8;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#f0cf6a}
+.footer-brand p{font-size:.88rem;color:#9fb2c5;margin-top:.7rem;line-height:1.8}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;padding-top:1.2rem;font-size:.82rem;color:#8ea3b6}
+.footer-bottom a{color:#c9d6e2}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(15,27,45,.94);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--teal),var(--ink));color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(15,27,45,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{margin-top:.5rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .header-inner{flex-wrap:wrap;padding:.7rem 0}
+  .menu-toggle{display:flex}
+  .nav{
+    order:3;width:100%;flex-direction:column;align-items:stretch;gap:0;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav.open{max-height:24rem;padding-bottom:.6rem}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  .search-box input{width:7rem}
+  .hero-stats{grid-template-columns:1fr;max-width:20rem}
+  .product-grid{grid-template-columns:repeat(auto-fill,minmax(13.5rem,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-count{width:100%;margin-left:0;margin-top:.4rem}
+}
+@media (max-width:480px){
+  .search-box{display:none}
+  .product-grid{grid-template-columns:1fr}
+  .hero-badge{flex-direction:column;align-items:flex-start;gap:.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="黑真珠品牌首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>黑真珠</span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">品牌故事</a>
+      <a href="#standard">黑真珠标准</a>
+      <a href="#collection">系列臻品</a>
+      <a href="#knowledge">鉴别保养</a>
+      <a href="#journal">珠事观察</a>
+      <a href="#service">购买与定制</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch">搜索黑真珠系列产品</label>
+        <input id="siteSearch" type="search" placeholder="搜索系列 / 材质 / 工艺">
+        <button class="icon-btn" id="searchBtn" type="button" aria-label="执行搜索">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">PEARL ATELIER · 黑真珠</span>
+        <h1 id="heroTitle">黑真珠，把深海的<em>夜色</em>戴在身上</h1>
+        <p class="lead">黑真珠并非简单的深色装饰品。它以天然形成的孔雀绿光泽、细腻的表层纹理与稀有产量而得名。品牌自 2009 年起专注黑真珠的选珠、设计与镶嵌，坚持一珠一档案，让每一件黑真珠饰品都能追溯产地、生长年限与分级结论。</p>
+        <div class="hero-stats">
+          <div><strong>16 年</strong><span>黑真珠甄选经验</span></div>
+          <div><strong>280+</strong><span>年合作珠场与工坊</span></div>
+          <div><strong>98.6%</strong><span>客户复购与推荐率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1614031679232-0d1e96d8d5a8?auto=format&fit=crop&w=1000&q=70" alt="黑真珠项链特写，深色珍珠在柔光下呈现孔雀绿光泽" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">
+          <span>本期主推 · <b>深海孔雀系列</b></span>
+          <span>天然黑真珠 / 手工镶嵌</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="aboutTitle">从一颗未经打磨的黑真珠开始</h2>
+        <p>我们相信，好的黑真珠从来不需要夸张的装饰。它自带的光泽层次，足以在静止时也保持流动感。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=70" alt="珠宝工坊中设计师查看黑真珠表面光泽与圆度" loading="lazy" width="1000" height="800">
+        </div>
+        <div class="about-text">
+          <h3>只做可以讲清楚来历的黑真珠</h3>
+          <p>黑真珠的珍贵，在于它对生长环境极为苛刻。水温、盐度、洋流与母贝的成熟周期都会影响表层光泽。品牌每年只挑选经由合作珠场长期观察的批次，逐颗确认圆度、珠层厚度与伴色，再送入设计环节。</p>
+          <p>我们的设计师长期驻场，与镶嵌师傅共同完成从草图到成品的全过程。每一件黑真珠作品在交付前都会完成二次复检，附上独立的品质卡与保养说明，让佩戴者真正了解手上这颗珠子的来处。</p>
+          <p>品牌坚持克制、耐看的设计语言：不做过度抛光的金属处理，不叠加无意义的装饰结构，让黑真珠的天然光泽成为视觉中心。这也是我们理解的黑真珠风格——低调，却有辨识度。</p>
+          <div class="pill-tags" role="group" aria-label="品牌关键词">
+            <button type="button" aria-pressed="true">天然黑真珠</button>
+            <button type="button" aria-pressed="false">一珠一档</button>
+            <button type="button" aria-pressed="false">手工镶嵌</button>
+            <button type="button" aria-pressed="false">克制设计</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDARD -->
+  <section id="standard" aria-labelledby="standardTitle" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Pearl Grading</span>
+        <h2 id="standardTitle">黑真珠的五个判断维度</h2>
+        <p>黑真珠的价值并不只由颜色决定。光泽、圆度、珠层、瑕疵与伴色共同构成分级结论，缺一不可。</p>
+      </div>
+      <div class="std-grid">
+        <article class="card std-card">
+          <div class="num">01</div>
+          <h3>光泽强度</h3>
+          <p>黑真珠的光泽来自珠层对光线的多次折射。优质黑真珠在自然光下会出现清晰的镜面反射与流动光斑，而非发闷的哑光。</p>
+          <div class="bar"></div>
+        </article>
+        <article class="card std-card">
+          <div class="num">02</div>
+          <h3>圆度与对称</h3>
+          <p>正圆的黑真珠在串饰中排布均衡，视觉节奏更完整。近圆与水滴形则更适合耳饰和吊坠，需结合设计整体判断。</p>
+          <div class="bar"></div>
+        </article>
+        <article class="card std-card">
+          <div class="num">03</div>
+          <h3>珠层厚度</h3>
+          <p>珠层越厚，黑真珠的耐磨损与光泽持久性越好。过薄的珠层在长期佩戴后容易出现光泽衰减，因此入档前会做专项检测。</p>
+          <div class="bar"></div>
+        </article>
+        <article class="card std-card">
+          <div class="num">04</div>
+          <h3>瑕疵分布</h3>
+          <p>天然生长必然带有纹理。关键在于瑕疵是否集中在正面、是否影响佩戴观感。轻微的生长纹不影响黑真珠的整体美感。</p>
+          <div class="bar"></div>
+        </article>
+        <article class="card std-card">
+          <div class="num">05</div>
+          <h3>伴色与晕彩</h3>
+          <p>孔雀绿、紫红与古铜是黑真珠常见的伴色。伴色越清晰、过渡越自然，黑真珠在转动时呈现的层次就越丰富。</p>
+          <div class="bar"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Collection</span>
+        <h2 id="collectionTitle">黑真珠系列臻品</h2>
+        <p>按材质与场景筛选，查看每一件黑真珠作品的工艺要点。点击心动与收藏，可保留你的偏好记录。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="产品筛选">
+        <button class="chip active" type="button" data-filter="all">全部系列</button>
+        <button class="chip" type="button" data-filter="necklace">项链</button>
+        <button class="chip" type="button" data-filter="earring">耳饰</button>
+        <button class="chip" type="button" data-filter="pendant">吊坠</button>
+        <button class="chip" type="button" data-filter="ring">戒饰</button>
+        <span class="filter-count" id="filterCount">共 6 件作品</span>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="card product-card" data-cat="necklace" data-keywords="项链 深海孔雀 天然黑真珠 圆珠">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=70" alt="深海孔雀系列黑真珠项链，正圆珠串搭配极简金属扣" loading="lazy" width="800" height="600">
+            <span class="badge">项链</span>
+          </div>
+          <div class="product-body">
+            <h3>深海孔雀 · 正圆珠串项链</h3>
+            <p>选用同级孔雀绿伴色黑真珠，逐颗配对圆度与光泽，珠间以隐形金属隔珠固定，佩戴时贴合颈部曲线。</p>
+            <div class="product-meta">
+              <span class="price">¥ 12,800 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="128"><span aria-hidden="true">♥</span> <b>128</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="earring" data-keywords="耳饰 夜潮 水滴 黑真珠 耳钉">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=70" alt="夜潮系列黑真珠水滴耳饰，单颗深色珍珠垂坠于细链下方" loading="lazy" width="800" height="600">
+            <span class="badge">耳饰</span>
+          </div>
+          <div class="product-body">
+            <h3>夜潮 · 水滴垂坠耳饰</h3>
+            <p>以水滴形黑真珠呼应潮汐曲线，总重轻盈不拉扯耳垂，转动时伴色由古铜过渡至孔雀绿，层次分明。</p>
+            <div class="product-meta">
+              <span class="price">¥ 3,680 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="96"><span aria-hidden="true">♥</span> <b>96</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="pendant" data-keywords="吊坠 墨影 黑真珠 锁骨链 18K">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=70" alt="墨影系列黑真珠吊坠，镂空金属托架包裹深色珍珠" loading="lazy" width="800" height="600">
+            <span class="badge">吊坠</span>
+          </div>
+          <div class="product-body">
+            <h3>墨影 · 镂空托架吊坠</h3>
+            <p>托架采用镂空结构，减少金属对黑真珠的遮挡，光线可从侧面进入，让珠面光斑在不同角度下自然变化。</p>
+            <div class="product-meta">
+              <span class="price">¥ 2,980 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="147"><span aria-hidden="true">♥</span> <b>147</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="necklace" data-keywords="项链 星轨 黑真珠 混搭 设计">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="星轨系列黑真珠与细链混搭项链，多层结构错落排布" loading="lazy" width="800" height="600">
+            <span class="badge">项链</span>
+          </div>
+          <div class="product-body">
+            <h3>星轨 · 多层混搭项链</h3>
+            <p>双链错层的结构让黑真珠与细链形成节奏对比，适合日常通勤与正式场合切换，减少单颗珠子的沉重感。</p>
+            <div class="product-meta">
+              <span class="price">¥ 5,480 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="83"><span aria-hidden="true">♥</span> <b>83</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="ring" data-keywords="戒饰 潮汐 黑真珠 开口戒 镶嵌">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=70" alt="潮汐系列黑真珠开口戒饰，珠体镶嵌于弧形托座之中" loading="lazy" width="800" height="600">
+            <span class="badge">戒饰</span>
+          </div>
+          <div class="product-body">
+            <h3>潮汐 · 开口镶嵌戒饰</h3>
+            <p>开口结构可微调松紧，珠托底部留有透气缝隙，减少长期佩戴对黑真珠表面的摩擦，适合日常佩戴。</p>
+            <div class="product-meta">
+              <span class="price">¥ 2,360 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="61"><span aria-hidden="true">♥</span> <b>61</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="earring" data-keywords="耳饰 星屿 黑真珠 耳钉 一对">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1635767798638-3e25273a8236?auto=format&fit=crop&w=800&q=70" alt="星屿系列黑真珠耳钉，一对深色珍珠以极简托片固定" loading="lazy" width="800" height="600">
+            <span class="badge">耳饰</span>
+          </div>
+          <div class="product-body">
+            <h3>星屿 · 极简托片耳钉</h3>
+            <p>托片面积控制在珠径的三分之一，正面观感接近裸珠。配对时严格核对直径与伴色一致性，适合成对收藏。</p>
+            <div class="product-meta">
+              <span class="price">¥ 1,980 起</span>
+              <div class="product-actions">
+                <button class="icon-btn like-btn" type="button" data-count="112"><span aria-hidden="true">♥</span> <b>112</b></button>
+                <button class="icon-btn save-btn" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <p>没有找到匹配的黑真珠作品。换个关键词试试，例如「项链」「孔雀绿」或「耳钉」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE -->
+  <section id="knowledge" aria-labelledby="knowledgeTitle" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How To</span>
+        <h2 id="knowledgeTitle">黑真珠鉴别与保养问答</h2>
+        <p>关于黑真珠的常见疑问，我们把答案写清楚。点击问题即可展开详细说明。</p>
+      </div>
+
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何初步判断一颗黑真珠是否为天然色？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>先看光泽层次。天然黑真珠的伴色通常会在转动时出现连续过渡，孔雀绿、紫红与古铜之间没有生硬分界。染色处理过的珠子往往颜色集中在表层，放大后可见颜色沿纹理沉积。再结合珠层检测与正规分级报告，结论会更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑真珠的孔雀绿伴色会随着佩戴消失吗？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>不会突然消失，但长期接触汗液、香水和清洁剂会削弱表面光泽。黑真珠的珠层是天然矿物结构，日常佩戴后建议用微湿软布轻拭并自然晾干，避免长时间暴晒与高温烘干，光泽可以维持很多年。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">珍珠耳饰与项链应该如何存放？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>黑真珠怕刮擦也怕挤压。建议单独放入带软衬的饰品格，与其他金属饰品隔开。项链平放或用软袋悬挂，避免链条长期缠绕拉扯珠孔。耳饰托架朝上收纳，减少正面摩擦。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线上购买黑真珠饰品，如何确认尺寸与适配感？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>我们会为每件黑真珠提供珠径、链长与整体重量数据，并附佩戴示意。项链默认 42 厘米，可申请延长至 45 厘米；耳饰重量超过 2.4 克时会加配防滑耳堵。下单前可先咨询客服获取实拍视频。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑真珠饰品提供哪些售后维护？<span class="plus" aria-hidden="true"></span></button>
+          <div class="faq-a"><p>所有黑真珠作品提供两年内免费清洁与珠孔检查，链条与耳针断裂可享一次免费维修。若珠体出现松动，我们建议尽快寄回处理，避免珠子脱落遗失。定制作品额外提供一次免费翻新抛光服务。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Pearl Journal</span>
+        <h2 id="journalTitle">珠事观察 · 黑真珠行业动态</h2>
+        <p>来自珠场、工坊与设计台的一线记录，帮助你理解黑真珠的价格、工艺与流行趋势。</p>
+      </div>
+
+      <div class="journal-grid">
+        <article class="card journal-card">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=70" alt="黑真珠原料分级现场，工作人员在灯下逐颗检查珠面" loading="lazy" width="800" height="500">
+          <div class="journal-body">
+            <span class="date">2026 / 12 / 03</span>
+            <h3>珠层厚度检测升级，黑真珠分级更透明</h3>
+            <p>本月起，合作珠场启用新一代无损检测设备，可在不损伤珠面的前提下记录黑真珠的珠层数据，分级卡将同步展示检测结果。</p>
+            <a class="read-link" href="#service">了解分级流程 →</a>
+          </div>
+        </article>
+        <article class="card journal-card">
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=70" alt="设计师在工作台绘制黑真珠首饰草图，旁边摆放深色珍珠" loading="lazy" width="800" height="500">
+          <div class="journal-body">
+            <span class="date">2026 / 11 / 18</span>
+            <h3>低饱和金属托架，让黑真珠伴色更突出</h3>
+            <p>设计团队今年减少了亮面金属的使用比例，改用哑光托架与细结构，使黑真珠的孔雀绿伴色在自然光下更清晰。</p>
+            <a class="read-link" href="#collection">查看系列作品 →</a>
+          </div>
+        </article>
+        <article class="card journal-card">
+          <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=70" alt="佩戴黑真珠耳饰的人物侧脸特写，展示日常穿搭效果" loading="lazy" width="800" height="500">
+          <div class="journal-body">
+            <span class="date">2026 / 10 / 29</span>
+            <h3>通勤场景下的黑真珠搭配：从耳钉到细项链</h3>
+            <p>黑真珠并不只属于正式场合。小珠径耳钉搭配针织与衬衫，能形成克制的亮点；细项链则适合在领口留出一段呼吸空间。</p>
+            <a class="read-link" href="#knowledge">阅读保养建议 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="serviceTitle" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Custom &amp; Service</span>
+        <h2 id="serviceTitle">黑真珠定制与购买服务</h2>
+        <p>从选珠到成品，我们保留完整沟通记录。定制周期通常为 15 至 25 个工作日。</p>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h2>预约一次黑真珠选珠体验</h2>
+          <p>留下联系方式，设计顾问会与你确认珠径、伴色偏好与佩戴场景，并提供当期可选的天然黑真珠清单。每颗珠子都会附带独立编号与分级说明。</p>
+          <ul style="list-style:none;display:grid;gap:.4rem;color:#cfe0ec;font-size:.92rem">
+            <li>· 免费黑真珠分级讲解与实物观察</li>
+            <li>· 定制镌刻与链长调整</li>
+            <li>· 两年免费清洁与珠体检查</li>
+          </ul>
+        </div>
+        <form class="cta-form" id="serviceForm" novalidate>
+          <label class="sr-only" for="ctaName">姓名</label>
+          <input id="ctaName" name="name" type="text" placeholder="您的称呼" required>
+          <label class="sr-only" for="ctaPhone">联系方式</label>
+          <input id="ctaPhone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff">
+          <span class="dot" aria-hidden="true"></span>
+          <span>黑真珠</span>
+        </div>
+        <p>黑真珠品牌官网，专注天然黑真珠饰品设计、分级与保养服务。让每一颗黑真珠都有清楚的来历与可靠的品质记录。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#standard">黑真珠标准</a></li>
+          <li><a href="#journal">珠事观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#collection">黑真珠项链</a></li>
+          <li><a href="#collection">黑真珠耳饰</a></li>
+          <li><a href="#collection">黑真珠吊坠</a></li>
+          <li><a href="#collection">黑真珠戒饰</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#knowledge">鉴别与保养</a></li>
+          <li><a href="#service">定制预约</a></li>
+          <li><a href="#service">售后维护</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑真珠 HEIZHENZHU · 天然黑真珠饰品品牌</span>
+      <span><a href="#top">返回页面顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const nav = document.getElementById('mainNav');
+  const menuToggle = document.getElementById('menuToggle');
+  menuToggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* 导航高亮 */
+  const navLinks = Array.from(nav.querySelectorAll('a'));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(s => observer.observe(s));
+  }
+
+  /* 品牌标签切换 */
+  document.querySelectorAll('.pill-tags button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.pill-tags button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  const filterBar = document.getElementById('filterBar');
+  const productGrid = document.getElementById('productGrid');
+  const cards = Array.from(productGrid.querySelectorAll('.product-card'));
+  const filterCount = document.getElementById('filterCount');
+  const emptyState = document.getElementById('emptyState');
+  const searchInput = document.getElementById('siteSearch');
+  let activeFilter = 'all';
+
+  function applyFilters() {
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      const text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      const queryOk = !q || text.includes(q);
+      const show = catOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 件作品';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  filterBar.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      filterBar.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  document.getElementById('searchBtn').addEventListener('click', () => {
+    applyFilters();
+    const count = filterCount.textContent;
+    showToast('已筛选：' + count);
+    document.getElementById('collection').scrollIntoView({ behavior: 'smooth' });
+  });
+  searchInput.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* 点赞 */
+  productGrid.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const b = btn.querySelector('b');
+      let n = parseInt(b.textContent, 10);
+      const liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已标记心动' : '已取消心动');
+    });
+  });
+
+  /* 收藏 */
+  productGrid.querySelectorAll('.save-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faq .faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faq .faq-item').forEach(other => {
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded', 'true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 预约表单 */
+  const form = document.getElementById('serviceForm');
+  const formNote = document.getElementById('formNote');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const phone = form.phone.value.trim();
+    if (!name) { formNote.textContent = '请填写您的称呼。'; form.name.focus(); return; }
+    if (!phone) { formNote.textContent = '请填写手机号或邮箱，方便顾问联系您。'; form.phone.focus(); return; }
+    formNote.textContent = '预约已提交，设计顾问将在 24 小时内与您联系。';
+    showToast('预约提交成功');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* 初始化 */
+  applyFilters();
+})();
+</script>
+</body>
+</html>
